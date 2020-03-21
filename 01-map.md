@@ -1,4 +1,4 @@
-# 1. Entendendo a funão map em js
+# 01. Entendendo a funão map em js
 
 [tutorial MDN](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
