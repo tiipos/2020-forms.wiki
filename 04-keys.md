@@ -1,4 +1,4 @@
-# 4. Chaves e sub componentes com chaves
+# 04. Chaves e sub componentes com chaves
 
 ## Adicionar a propriedade key ao componente que é item
 
