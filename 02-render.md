@@ -1,4 +1,4 @@
-# 2. Renderizando múltiplos componentes
+# 02. Renderizando múltiplos componentes
 
 ## Criar aplicativo react
 ```bash
