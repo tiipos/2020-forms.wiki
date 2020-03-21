@@ -79,17 +79,6 @@ let tasks = [
   { id: 5, title: "publicar notas", done: false },
 ]
 
-class List extends React.Component {
-  render() {
-    const { list } = this.props;
-    const tasks_list = list.map((item) => <li onClick={(e) => item.done = true}>
-      {item.done ? "FEITO " : ""}
-      {item.title}
-    </li>)
-    return (<ul>{tasks_list}</ul>);
-  }
-}
-
 function App() {
   const list = tasks.map( (item) => <li>{item.title}</li> )
   return (
