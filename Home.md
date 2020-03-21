@@ -4,10 +4,10 @@
 
 [tutorial reactjs sobre Listas e chaves](https://pt-br.reactjs.org/docs/lists-and-keys.html)
 
-1. [Entendendo a função map em js](map)
-2. [Renderizando múltiplos elementos](render)
-3. [Componente de lista básico](component)
-4. [Chaves](keys) e sub componentes com chaves
+1. [Entendendo a função map em js](01-map)
+2. [Renderizando múltiplos elementos](02-render)
+3. [Componente de lista básico](03-component)
+4. [Chaves](04-keys) e sub componentes com chaves
 5. Chaves devem ser únicas apenas entre elementos irmãos (ver tutorial)
 6. Incluindo map() no JSX (ver tutorial)
 
