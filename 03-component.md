@@ -1,4 +1,4 @@
-# 3. Componente de lista básico
+# 03. Componente de lista básico
 
 ## Transformar as tags html em componentes react
 ```jsx
